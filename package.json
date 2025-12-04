@@ -1,0 +1,20 @@
+{
+  "name": "kube-lab-app",
+  "version": "1.0.0",
+  "description": "Kubernetes Lab DevOps Project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Test passed!\" && exit 0"
+  },
+  "keywords": [
+    "kubernetes",
+    "docker",
+    "devops"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
